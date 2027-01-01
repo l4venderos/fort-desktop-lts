@@ -52,7 +52,7 @@ Partial Class Form1
         'WebView1
         '
         Me.WebView1.DisableInputMsgRouting = False
-        Me.WebView1.Url = "https://www.fort1nd.com"
+        Me.WebView1.Url = "https://beta.fort1nd.com"
         '
         'MenuStrip1
         '
@@ -93,7 +93,7 @@ Partial Class Form1
         '
         Me.FortforumsToolStripMenuItem.Name = "FortforumsToolStripMenuItem"
         Me.FortforumsToolStripMenuItem.Size = New System.Drawing.Size(180, 22)
-        Me.FortforumsToolStripMenuItem.Text = "fort.forums"
+        Me.FortforumsToolStripMenuItem.Text = "fort.social (back up button)"
         '
         'ExitToolStripMenuItem
         '
@@ -130,7 +130,7 @@ Partial Class Form1
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.MainMenuStrip = Me.MenuStrip1
         Me.Name = "Form1"
-        Me.Text = "fort.desktop - version 1.13"
+        Me.Text = "fort.desktop - version 1.13.1a LTS"
         Me.MenuStrip1.ResumeLayout(False)
         Me.MenuStrip1.PerformLayout()
         Me.ResumeLayout(False)
