@@ -58,7 +58,7 @@ Partial Class Form2
         Me.Label3.Name = "Label3"
         Me.Label3.Size = New System.Drawing.Size(324, 26)
         Me.Label3.TabIndex = 7
-        Me.Label3.Text = "discord: rynizx or lestercrest.001"
+        Me.Label3.Text = "Discord: rynizx or lestercrest.001"
         '
         'Label2
         '
@@ -68,7 +68,7 @@ Partial Class Form2
         Me.Label2.Name = "Label2"
         Me.Label2.Size = New System.Drawing.Size(128, 26)
         Me.Label2.TabIndex = 6
-        Me.Label2.Text = "version 1.13"
+        Me.Label2.Text = "version 1.13.1a LTS"
         '
         'Label1
         '
@@ -88,7 +88,7 @@ Partial Class Form2
         Me.Label5.Name = "Label5"
         Me.Label5.Size = New System.Drawing.Size(257, 26)
         Me.Label5.TabIndex = 10
-        Me.Label5.Text = "Feel free to join the cove!"
+        Me.Label5.Text = "Feel free to join The Cove of H!"
         '
         'Form2
         '
@@ -105,7 +105,7 @@ Partial Class Form2
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.MaximizeBox = False
         Me.Name = "Form2"
-        Me.Text = "About"
+        Me.Text = "About this program"
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
