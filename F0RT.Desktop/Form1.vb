@@ -16,7 +16,7 @@ Public Class Form1
         End If
 
         ' Load initial URL
-        WebView1.LoadUrl("https://www.fort1nd.com")
+        WebView1.LoadUrl("https://beta.fort1nd.com")
 
         ' Attach NewWindow event to force popups into current WebView
         AddHandler WebView1.NewWindow, AddressOf WebView1_NewWindow
@@ -24,11 +24,11 @@ Public Class Form1
 
     ' ---------------- Menu Click Handlers ----------------
     Private Sub HomeToolStripMenuItem_Click(sender As Object, e As EventArgs)
-        WebView1.LoadUrl("https://www.fort1nd.com")
+        WebView1.LoadUrl("https://beta.fort1nd.com")
     End Sub
 
     Private Sub GamesToolStripMenuItem_Click(sender As Object, e As EventArgs)
-        WebView1.LoadUrl("https://www.fort1nd.com/games")
+        WebView1.LoadUrl("https://beta.fort1nd.com/")
     End Sub
 
     Private Sub FileToolStripMenuItem_Click(sender As Object, e As EventArgs)
@@ -44,7 +44,7 @@ Public Class Form1
         If IsPolicyEnabled("NoFortForums") Then
             MsgBox("Access to Fort Forums has been disabled by your administrator.", MsgBoxStyle.Critical, "Access Denied")
         Else
-            WebView1.LoadUrl("https://forums.fort1nd.com")
+            WebView1.LoadUrl("https://social.fort1nd.com")
         End If
     End Sub
 
@@ -54,10 +54,6 @@ Public Class Form1
         Else
             Process.Start("https://discord.gg/NhYaaPFTYr")
         End If
-    End Sub
-
-    Private Sub FortgamesLIVEToolStripMenuItem_Click(sender As Object, e As EventArgs)
-        MsgBox("Ask lestercrest.001 about this program.", 64, "fort.games LIVE")
     End Sub
 
     Private Sub ArtspaceToolStripMenuItem_Click(sender As Object, e As EventArgs)
@@ -119,13 +115,6 @@ Public Class Form1
         Process.Start("https://baldibaldimore1991.nekoweb.org")
     End Sub
 
-    Private Sub Fort10ToolStripMenuItem_Click(sender As Object, e As EventArgs)
-        MsgBox("Details:" & vbCrLf & "version: Win10 21H2/22H2" & vbCrLf & "contact: lestercrest.001", 64, "fort10")
-    End Sub
-
-    Private Sub FortOSToolStripMenuItem_Click(sender As Object, e As EventArgs)
-        MsgBox("Ask Pingu for the fortOS! I do not have it", 64, "Information")
-    End Sub
 
     Private Sub MenuStrip1_ItemClicked(sender As Object, e As ToolStripItemClickedEventArgs)
 
@@ -141,10 +130,6 @@ Public Class Form1
 
     Private Sub ToolStripButton3_Click(sender As Object, e As EventArgs)
         WebView1.LoadUrl("https://files.fort1nd.com")
-    End Sub
-
-    Private Sub ToolStripButton4_Click(sender As Object, e As EventArgs)
-        MsgBox("There will be a betas page soon, during the time being, you can join the cove, contact rynizx or lestercrest.001" & vbCrLf & "", 64, "Information")
     End Sub
 
     Private Sub ToolStripButton5_Click(sender As Object, e As EventArgs)
@@ -171,7 +156,7 @@ Public Class Form1
         If IsPolicyEnabled("ProhibitTextart") Then
             MsgBox("Access to Textart has been disabled by your administrator.", MsgBoxStyle.Critical, "Access Denied")
         Else
-            WebView1.LoadUrl("https://www.fort1nd.com/social/textart")
+            WebView1.LoadUrl("https://beta.fort1nd.com/social/textart")
         End If
     End Sub
 
